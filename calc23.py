@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Command-line helper that prints the product of 23 × 23."""
+"""Command-line helper that prints the product of 23 * 23."""
 
 from __future__ import annotations
 
